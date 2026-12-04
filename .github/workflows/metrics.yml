@@ -15,9 +15,14 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: gabriellima3
           template: classic
-          base: header, activity, community, repositories
+          base: header, activity
+          base_indepth: no
           plugin_languages: yes
           plugin_languages_limit: 8
-          plugin_isocalendar: yes
+          plugin_languages_indepth: yes
+          plugin_languages_analysis_timeout: 15
           config_timezone: America/Sao_Paulo
+          config_display: large
+          config_twemoji: no
+          use_mocked_data: no
           filename: github-metrics.svg
